@@ -1,0 +1,22 @@
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = [
+    "E501",  # Line too long (handled by formatter)
+]
+
+[tool.ruff.lint.per-file-ignores]
+# MCP servers must catch broad exceptions to always return strings
+"servers/*.py" = ["BLE001"]  # Broad exception catch
+
+[tool.pylint.messages_control]
+disable = [
+    "broad-exception-caught",  # MCP servers require this pattern
+]
+
+[tool.pyright]
+typeCheckingMode = "basic"
+reportUnusedVariable = true
+reportUnusedImport = true
