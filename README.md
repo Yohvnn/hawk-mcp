@@ -7,6 +7,9 @@ A powerful local AI orchestrator using **MCP (Model Context Protocol)** and **Ol
 ![Ollama](https://img.shields.io/badge/Ollama-Llama%203.1-purple)
 ![Windows](https://img.shields.io/badge/Platform-Windows-lightgrey)
 
+
+![Hawk MCP](docs/screenshots/hawk-mcp.png)
+
 ---
 
 ## ✨ Features
